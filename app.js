@@ -63,7 +63,7 @@ btn.addEventListener("click", async (evt) =>{
 
 });
 
-// add feature
+// add feature - form
 // let URL ="https://catfact.ninja/fact";
 
 // fetch(URL)
